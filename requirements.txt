@@ -1,0 +1,5 @@
+jupyter
+keras==3.9.2
+matplotlib==3.10.3
+numpy==2.1.3
+tensorflow==2.19.0
